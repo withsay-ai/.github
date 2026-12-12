@@ -15,4 +15,4 @@
 - [ ] Tests cover the change, and they use no network, no API key and no real `HOME` (contract §1.2)
 - [ ] `cargo fmt --all --check` and `cargo clippy --workspace --all-targets -- -D warnings` pass, if Rust changed
 - [ ] Docs (README, `docs/book`, `spec/`, `examples/`) updated if user-visible behaviour changed
-- [ ] **I have read the [Contributor License Agreement](https://github.com/rushabh31/withsay.ai/blob/main/CLA.md) and I agree to it for this and all my future contributions to this project.** I keep the copyright in my work; I may make this agreement (for example, my employer allows it).
+- [ ] **I have read the [Contributor License Agreement](https://github.com/withsay-ai/withsay/blob/main/CLA.md) and I agree to it for this and all my future contributions to this project.** I keep the copyright in my work; I may make this agreement (for example, my employer allows it).
